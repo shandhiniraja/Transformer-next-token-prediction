@@ -1,0 +1,18 @@
+{
+  "best_epoch": 4,
+  "test_loss": 4.6623598577730325,
+  "test_accuracy": 0.24425448430493274,
+  "test_top5_accuracy": 0.42614910313901344,
+  "test_perplexity": 105.88566265766758,
+  "parameters": 1233920,
+  "training_minutes": 8.10799617767334,
+  "config": {
+    "vocab_size": 5000,
+    "block_size": 64,
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 3,
+    "d_ff": 512,
+    "dropout": 0.1
+  }
+}

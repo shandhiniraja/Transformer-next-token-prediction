@@ -1,0 +1,13 @@
+{
+  "data_file": "tiny_shakespeare.txt",
+  "characters": 1115394,
+  "total_tokens": 285478,
+  "unique_tokens_in_corpus": 12544,
+  "vocab_size": 5000,
+  "unk_rate": 0.03318294137716293,
+  "train_tokens": 256930,
+  "val_tokens": 28548,
+  "train_windows": 8028,
+  "val_windows": 446,
+  "block_size": 64
+}
